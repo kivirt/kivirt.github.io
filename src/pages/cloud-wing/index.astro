@@ -1,0 +1,169 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+	title="Cloud Wing — Pixel Plane Puzzle | Kivirt Games"
+	description="Cloud Wing official page & support: 800 stages across 8 tours, 180 studio pixel artworks, and 21 Special Exhibitions."
+>
+	<section class="card app-hero">
+		<img class="app-icon" src="/images/cloud-wing-icon.png" alt="Cloud Wing" />
+		<div>
+			<span class="pkg">io.github.kivirt.cloudwing &middot; v1.0.0 (Phase 1)</span>
+			<h1>Cloud Wing</h1>
+			<p class="subtitle">
+				<span data-ko>구름 위 활주로에서 펼치는 24색 전략 픽셀 비행 퍼즐</span>
+				<span data-en>24-Color Tactical Pixel Plane Puzzle Above the Clouds</span>
+			</p>
+			<div class="actions">
+				<a class="btn btn-primary" href="/cloud-wing/privacy">
+					<span data-ko>개인정보처리방침 보기</span>
+					<span data-en>Privacy Policy</span>
+				</a>
+				<a class="btn btn-outline" href="mailto:kivirtgames@gmail.com">
+					<span data-ko>고객지원 문의 (이메일)</span>
+					<span data-en>Contact Support</span>
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<section class="grid">
+		<div class="card feature">
+			<h2>
+				<span data-ko>Phase 1 · 800레벨 톱니바퀴 투어</span>
+				<span data-en>Phase 1 · 800-Level Sawtooth Tours</span>
+			</h2>
+			<p>
+				<span data-ko>
+					시원한 콤보 투어와 전술 투어가 번갈아 이어지는 8개 100레벨 투어. 리프레시·상승·피크 파동으로
+					피로감 없이 800개 스테이지를 완주할 수 있습니다.
+				</span>
+				<span data-en>
+					Eight alternating 100-level tours blending breezy combo stages and tactical challenges in a refreshing
+					sawtooth pacing curve from Lv 1 to Lv 800.
+				</span>
+			</p>
+		</div>
+
+		<div class="card feature">
+			<h2>
+				<span data-ko>180종 스튜디오 아트 + 21종 특별 전시관</span>
+				<span data-en>180 Studio Artworks + 21 Special Exhibitions</span>
+			</h2>
+			<p>
+				<span data-ko>
+					입문 31×27부터 네이티브 47×41 스튜디오 HD, 그리고 최대 93×81(7,185타일) 초고밀도 24색 특별 전시관까지
+					비행 도감에 소인을 모으는 재미를 느껴보세요.
+				</span>
+				<span data-en>
+					Progress from clean 31×27 onboarding art to native 47×41 studio HD mosaics and 21 ultra-dense 24-color
+					Special Exhibitions scaling up to 93×81 tiles.
+				</span>
+			</p>
+		</div>
+
+		<div class="card feature">
+			<h2>
+				<span data-ko>깊이 있는 항로 장치 &amp; 편대 전략</span>
+				<span data-en>Rich Sky Specials &amp; Formation Strategy</span>
+			</h2>
+			<p>
+				<span data-ko>
+					2칸·3칸 연결 편대, 셔터 카운트다운, 3색 열쇠 상자(황금·루비·에메랄드), 시안 기류 폭탄, 안개 타일,
+					2-HP 장갑 타일과 큐가 비면 자동 발동되는 2배속 마무리까지 완벽한 손맛을 제공합니다.
+				</span>
+				<span data-en>
+					Master 2- and 3-gate linked formations, countdown shutters, 3-color key vaults, cyan windburst crates,
+					fog veils, 2-HP armored tiles, and automatic 2x finish once the hangar clears.
+				</span>
+			</p>
+		</div>
+
+		<div class="card feature">
+			<h2>
+				<span data-ko>지원 &amp; 문의</span>
+				<span data-en>Support &amp; Inquiries</span>
+			</h2>
+			<p>
+				<span data-ko>
+					버그 제보, 건의사항, 개인정보 관련 문의는 아래 이메일로 보내주시면 빠르게 답변드리겠습니다.
+				</span>
+				<span data-en>
+					For bug reports, feedback, or privacy inquiries, reach out anytime by email.
+				</span>
+			</p>
+			<p class="support-mail">
+				<a href="mailto:kivirtgames@gmail.com">kivirtgames@gmail.com</a>
+			</p>
+		</div>
+	</section>
+</BaseLayout>
+
+<style>
+	.app-hero {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 24px;
+		background: linear-gradient(135deg, #ffffff 0%, #fffaf0 100%);
+	}
+	.app-icon {
+		width: 108px;
+		height: 108px;
+		border-radius: 24px;
+		box-shadow: 0 10px 22px rgba(22, 57, 100, 0.18);
+	}
+	.pkg {
+		display: inline-block;
+		font-size: 12px;
+		font-weight: 800;
+		padding: 3px 10px;
+		border-radius: 999px;
+		background: var(--teal-soft);
+		color: var(--teal);
+		margin-bottom: 6px;
+	}
+	h1 {
+		margin: 0;
+		font-size: 32px;
+		line-height: 1.15;
+	}
+	.subtitle {
+		margin: 6px 0 16px;
+		color: var(--ink-soft);
+		font-size: 15.5px;
+		font-weight: 600;
+	}
+	.actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 10px;
+	}
+
+	.grid {
+		margin-top: 24px;
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 18px;
+	}
+	.feature h2 {
+		margin: 0 0 8px;
+		font-size: 17.5px;
+	}
+	.feature p {
+		margin: 0;
+		color: var(--ink-soft);
+		font-size: 14.5px;
+	}
+	.support-mail {
+		margin-top: 12px !important;
+		font-weight: 800;
+	}
+
+	@media (max-width: 700px) {
+		.grid {
+			grid-template-columns: 1fr;
+		}
+	}
+</style>
